@@ -1,16 +1,16 @@
-# Bonemeal all the flowers
+# Bonemeal All The Flowers
 
 <div align="center">
 
 With this _simple_ mod you can **bonemeal all flowers**
 
-> this includes **all small flowers, the lush cave flower and flowers provided by the sniffer**!
+> This includes **all small flowers, the lush cave flower and Sniffer flowers**!
 
 </div>
 
-![All new bonemealable flowers](./images/allnewbonemealableflowers.png)
+![All newly bonemealable flowers](./images/allnewbonemealableflowers.png)
 
 <br>
 <br>
 
-Note: it should be compatible with other flower mods ;)
+Note: It should be compatible with other flower mods ;)
